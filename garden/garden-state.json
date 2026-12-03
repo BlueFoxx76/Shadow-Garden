@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03 04:14 CST",
-  "updated_iso": "2026-12-03T04:14:41-06:00",
-  "server_time": "2026-12-03T04:14:41-06:00",
-  "is_night": true,
+  "updated": "2026-12-03 06:10 CST",
+  "updated_iso": "2026-12-03T06:10:03-06:00",
+  "server_time": "2026-12-03T06:10:03-06:00",
+  "is_night": false,
   "poll_seconds": 120,
   "goal": {
     "monthly_target": 6000,
