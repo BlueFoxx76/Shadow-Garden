@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05 06:14 CST",
-  "updated_iso": "2026-12-05T06:14:09-06:00",
+  "updated": "2026-12-06 00:15 CST",
+  "updated_iso": "2026-12-06T00:15:38-06:00",
   "agents": [
     {
       "name": "Luna",
-      "room": "kitchen",
-      "activity": "Cooking in the kitchen"
+      "room": "lake",
+      "activity": "By the water"
     },
     {
       "name": "Delta",
@@ -14,8 +14,8 @@
     },
     {
       "name": "Nozomi",
-      "room": "bay",
-      "activity": "Waiting in the shop sunlight"
+      "room": "u_bed2",
+      "activity": "Resting"
     }
   ]
 }
