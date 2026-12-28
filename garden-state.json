@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20 00:14 CST",
-  "updated_iso": "2026-12-20T00:14:27-06:00",
-  "server_time": "2026-12-20T00:14:27-06:00",
-  "is_night": true,
+  "updated": "2026-12-28 16:13 CST",
+  "updated_iso": "2026-12-28T16:13:46-06:00",
+  "server_time": "2026-12-28T16:13:46-06:00",
+  "is_night": false,
   "poll_seconds": 120,
   "goal": {
     "monthly_target": 6000,
@@ -214,9 +214,9 @@
     {
       "name": "Luna",
       "place": "media_studio",
-      "activity": "Resting",
-      "status": "sleeping",
-      "last_active": "2026-12-17T04:34:34-06:00",
+      "activity": "Planning social posts",
+      "status": "working",
+      "last_active": "2026-12-28T15:58:09-06:00",
       "role": "Fox-girl · Social Lead",
       "projects": [
         {
@@ -258,7 +258,7 @@
       "place": "guard_post",
       "activity": "Resting",
       "status": "sleeping",
-      "last_active": "2026-12-17T04:34:26-06:00",
+      "last_active": null,
       "role": "Wolf beastkin · Security",
       "projects": [],
       "skills": [],
