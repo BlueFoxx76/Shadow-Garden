@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 00:11 CST",
-  "updated_iso": "2026-12-29T00:11:24-06:00",
+  "updated": "2026-12-29 06:08 CST",
+  "updated_iso": "2026-12-29T06:08:31-06:00",
   "agents": [
     {
       "name": "Luna",
@@ -9,13 +9,13 @@
     },
     {
       "name": "Delta",
-      "room": "u_bed3",
-      "activity": "Resting"
+      "room": "shop",
+      "activity": "Training in the shop"
     },
     {
       "name": "Nozomi",
-      "room": "u_bed2",
-      "activity": "Resting"
+      "room": "bay",
+      "activity": "Waiting in the shop sunlight"
     }
   ]
 }
