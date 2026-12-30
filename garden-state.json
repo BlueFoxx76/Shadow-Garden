@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29 06:08 CST",
-  "updated_iso": "2026-12-29T06:08:32-06:00",
-  "server_time": "2026-12-29T06:08:32-06:00",
-  "is_night": false,
+  "updated": "2026-12-30 00:12 CST",
+  "updated_iso": "2026-12-30T00:12:37-06:00",
+  "server_time": "2026-12-30T00:12:37-06:00",
+  "is_night": true,
   "poll_seconds": 120,
   "goal": {
     "monthly_target": 6000,
@@ -64,9 +64,21 @@
       "place": "scout_tower",
       "activity": "Resting",
       "status": "sleeping",
-      "last_active": "2026-12-17T04:34:35-06:00",
+      "last_active": "2026-12-29T20:49:02-06:00",
       "role": "Neko · Research Scout",
       "projects": [
+        {
+          "name": "2026-11-23-trending-ideas.md",
+          "path": "reports/2026-11-23-trending-ideas.md",
+          "date": "2026-12-29",
+          "summary": "Trend Scout Report: Monday, Nov 23, 2026 *Labels:** **[Fact]** = from the linked source, fetched or pulled this run. **[Read]** = my opin…"
+        },
+        {
+          "name": "2026-10-26-trending-ideas.md",
+          "path": "reports/2026-10-26-trending-ideas.md",
+          "date": "2026-12-29",
+          "summary": "Luna Foxx scouting — Mon Oct 26, 2026 *Labels:** **[Fact]** = from the linked source (I fetched each link this run). **[Read]** = my opin…"
+        },
         {
           "name": "2026-10-29-trending-ideas.md",
           "path": "reports/2026-10-29-trending-ideas.md",
@@ -84,18 +96,6 @@
           "path": "reports/2026-10-12-trending-ideas.md",
           "date": "2026-12-17",
           "summary": "Luna Foxx scouting — Mon Oct 12, 2026 Research only. Nothing was posted, signed up for, bought, or sent. Halloween is 19 days out. Nearly…"
-        },
-        {
-          "name": "2026-10-14-paid-image-packs-market.md",
-          "path": "reports/2026-10-14-paid-image-packs-market.md",
-          "date": "2026-12-17",
-          "summary": "Paid Image / Wallpaper Packs: Market Check (Oct 14, 2026) Mira Frostwhisker, research only. Nothing was signed up for, posted, bought, or…"
-        },
-        {
-          "name": "2026-11-16-trending-ideas.md",
-          "path": "reports/2026-11-16-trending-ideas.md",
-          "date": "2026-12-17",
-          "summary": "Trend Scout Report: Monday, Nov 16, 2026 Mira Frostwhisker (Research & Trend Scout) for Maxine and Foxx. Research only.*"
         }
       ],
       "skills": [
@@ -214,8 +214,8 @@
     {
       "name": "Luna",
       "place": "media_studio",
-      "activity": "Planning social posts",
-      "status": "working",
+      "activity": "Resting",
+      "status": "sleeping",
       "last_active": "2026-12-28T18:56:43-06:00",
       "role": "Fox-girl · Social Lead",
       "projects": [
