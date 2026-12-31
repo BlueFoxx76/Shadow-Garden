@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30 16:13 CST",
-  "updated_iso": "2026-12-30T16:13:12-06:00",
-  "server_time": "2026-12-30T16:13:12-06:00",
-  "is_night": false,
+  "updated": "2026-12-31 00:13 CST",
+  "updated_iso": "2026-12-31T00:13:26-06:00",
+  "server_time": "2026-12-31T00:13:26-06:00",
+  "is_night": true,
   "poll_seconds": 120,
   "goal": {
     "monthly_target": 6000,
@@ -62,8 +62,8 @@
     {
       "name": "Mira",
       "place": "scout_tower",
-      "activity": "Scanning research leads",
-      "status": "working",
+      "activity": "Resting",
+      "status": "sleeping",
       "last_active": "2026-12-29T20:49:02-06:00",
       "role": "Neko · Research Scout",
       "projects": [
@@ -214,8 +214,8 @@
     {
       "name": "Luna",
       "place": "media_studio",
-      "activity": "Waiting for a task",
-      "status": "idle",
+      "activity": "Resting",
+      "status": "sleeping",
       "last_active": "2026-12-28T18:56:43-06:00",
       "role": "Fox-girl · Social Lead",
       "projects": [
