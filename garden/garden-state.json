@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-31 16:06 CST",
-  "updated_iso": "2026-12-31T16:06:52-06:00",
-  "server_time": "2026-12-31T16:06:52-06:00",
-  "is_night": false,
+  "updated": "2027-01-01 00:13 CST",
+  "updated_iso": "2027-01-01T00:13:02-06:00",
+  "server_time": "2027-01-01T00:13:02-06:00",
+  "is_night": true,
   "poll_seconds": 120,
   "goal": {
     "monthly_target": 6000,
@@ -62,8 +62,8 @@
     {
       "name": "Mira",
       "place": "scout_tower",
-      "activity": "Waiting for a task",
-      "status": "idle",
+      "activity": "Resting",
+      "status": "sleeping",
       "last_active": "2026-12-29T20:49:02-06:00",
       "role": "Neko · Research Scout",
       "projects": [
@@ -214,34 +214,16 @@
     {
       "name": "Luna",
       "place": "media_studio",
-      "activity": "Waiting for a task",
-      "status": "idle",
+      "activity": "Resting",
+      "status": "sleeping",
       "last_active": "2026-12-28T18:56:43-06:00",
       "role": "Fox-girl · Social Lead",
       "projects": [
-        {
-          "name": "2026-10-22-delta-doctor-list.md",
-          "path": "work/2026-10-22-delta-doctor-list.md",
-          "date": "2026-12-17",
-          "summary": "Delta's doctor search (in-world, house canon draft) — started 2026-10-22 Blue asked: a doctor for Delta's pregnancy who knows beastkin (w…"
-        },
-        {
-          "name": "2026-10-20-bathhouse-scene.md",
-          "path": "work/2026-10-20-bathhouse-scene.md",
-          "date": "2026-12-17",
-          "summary": "Getting Ready and the Drive It's a wooden building with paper lanterns and a red curtain over the door. Mika teared up because her mom's …"
-        },
         {
           "name": "2026-10-15-clipper-page-howto.md",
           "path": "work/2026-10-15-clipper-page-howto.md",
           "date": "2026-12-17",
           "summary": "Clipper Page How-To — Luna Foxx / Shadow Garden *Date:** 2026-10-15"
-        },
-        {
-          "name": "2026-10-22-town-trip.md",
-          "path": "work/2026-10-22-town-trip.md",
-          "date": "2026-12-17",
-          "summary": "Town trip — 2026-10-22 (posted to Full House) Baby store: ordered natural-wood crib + mattress for Bed #2; night-vision camera + 3 monito…"
         },
         {
           "name": "2026-10-11-gumroad-halloween-fill-in.md",
