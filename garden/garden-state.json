@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01 16:11 CST",
-  "updated_iso": "2027-01-01T16:11:23-06:00",
-  "server_time": "2027-01-01T16:11:23-06:00",
-  "is_night": false,
+  "updated": "2027-01-02 00:10 CST",
+  "updated_iso": "2027-01-02T00:10:57-06:00",
+  "server_time": "2027-01-02T00:10:57-06:00",
+  "is_night": true,
   "poll_seconds": 120,
   "goal": {
     "monthly_target": 6000,
@@ -62,8 +62,8 @@
     {
       "name": "Mira",
       "place": "scout_tower",
-      "activity": "Waiting for a task",
-      "status": "idle",
+      "activity": "Resting",
+      "status": "sleeping",
       "last_active": "2026-12-29T20:49:02-06:00",
       "role": "Neko · Research Scout",
       "projects": [
